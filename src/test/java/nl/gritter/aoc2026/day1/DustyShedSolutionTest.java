@@ -6,6 +6,9 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
+/**
+ * Tests for Advent of Code 2026 <a href="https://adventofcode.com/2026/day/1">day 1</a>'s solution ({@link DustyShedSolution}).
+ */
 public class DustyShedSolutionTest {
 
     private DustyShedSolution solution;

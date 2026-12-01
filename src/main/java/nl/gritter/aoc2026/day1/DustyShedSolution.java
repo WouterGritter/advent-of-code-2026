@@ -9,6 +9,9 @@ import java.util.Map;
 import java.util.stream.IntStream;
 import nl.gritter.aoc2026.Solution;
 
+/**
+ * Solution to Advent of Code 2026 <a href="https://adventofcode.com/2026/day/1">day 1</a>.
+ */
 public class DustyShedSolution implements Solution {
 
     @Override
