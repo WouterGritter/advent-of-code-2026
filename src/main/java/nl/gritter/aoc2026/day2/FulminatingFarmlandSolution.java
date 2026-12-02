@@ -10,7 +10,7 @@ import nl.gritter.aoc2026.solution.Solution;
 import nl.gritter.aoc2026.solution.input.SolutionInput;
 
 /**
- * Solution to Advent of Code 2026 <a href="https://adventofcode.com/2026/day/1">day 2</a>.
+ * Solution to Advent of Code 2026 <a href="https://adventofcode.com/2026/day/2">day 2</a>.
  */
 public class FulminatingFarmlandSolution implements Solution {
 
