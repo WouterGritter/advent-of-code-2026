@@ -12,6 +12,8 @@ public interface SolutionInput {
 
     Stream<String> lines();
 
+    Stream<Character> characters();
+
     default Stream<Long> linesAsLongs() {
         return lines().map(Long::valueOf);
     }

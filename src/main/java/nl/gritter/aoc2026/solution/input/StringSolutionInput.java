@@ -31,4 +31,9 @@ public class StringSolutionInput implements SolutionInput {
     public Stream<String> lines() {
         return Arrays.stream(input.split("\n"));
     }
+
+    @Override
+    public Stream<Character> characters() {
+        return input.chars().mapToObj(c -> (char) c);
+    }
 }
