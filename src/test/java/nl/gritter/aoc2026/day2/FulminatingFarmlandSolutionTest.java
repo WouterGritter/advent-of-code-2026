@@ -3,11 +3,11 @@ package nl.gritter.aoc2026.day2;
 import static nl.gritter.aoc2026.SolutionTestRunner.SolutionPart.PART_ONE;
 import static nl.gritter.aoc2026.SolutionTestRunner.SolutionPart.PART_TWO;
 import static nl.gritter.aoc2026.SolutionTestRunner.printEvaluatedInput;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import nl.gritter.aoc2026.solution.input.ResourceSolutionInput;
 import nl.gritter.aoc2026.solution.input.SolutionInput;
 import nl.gritter.aoc2026.solution.input.StringSolutionInput;
-import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
@@ -50,52 +50,52 @@ public class FulminatingFarmlandSolutionTest {
 
     @Test
     public void shouldPassPartOneExamples() {
-        Assertions.assertEquals(
+        assertEquals(
                 16,
                 solution.evaluatePartOne(EXAMPLE_ONE));
 
-        Assertions.assertEquals(
+        assertEquals(
                 11,
                 solution.evaluatePartOne(EXAMPLE_TWO));
 
-        Assertions.assertEquals(
+        assertEquals(
                 30,
                 solution.evaluatePartOne(EXAMPLE_THREE));
 
-        Assertions.assertEquals(
+        assertEquals(
                 35,
                 solution.evaluatePartOne(EXAMPLE_FOUR));
     }
 
     @Test
     public void shouldPassPartOneInput() {
-        Assertions.assertEquals(
+        assertEquals(
                 3505,
                 solution.evaluatePartOne(INPUT));
     }
 
     @Test
     public void shouldPassPartTwoExamples() {
-        Assertions.assertEquals(
+        assertEquals(
                 32,
                 solution.evaluatePartTwo(EXAMPLE_FIVE));
 
-        Assertions.assertEquals(
+        assertEquals(
                 33,
                 solution.evaluatePartTwo(EXAMPLE_SIX));
 
-        Assertions.assertEquals(
+        assertEquals(
                 55,
                 solution.evaluatePartTwo(EXAMPLE_SEVEN));
 
-        Assertions.assertEquals(
+        assertEquals(
                 103,
                 solution.evaluatePartTwo(EXAMPLE_EIGHT));
     }
 
     @Test
     public void shouldPassPartTwoInput() {
-        Assertions.assertEquals(
+        assertEquals(
                 5869,
                 solution.evaluatePartTwo(INPUT));
     }
